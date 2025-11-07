@@ -1,0 +1,30 @@
+{
+  "llm": {
+    "openai": {
+      "api_type": "openai",
+	  "api_key": "<替换为你的 OpenAI API 密钥>",
+      "api_version": "",
+	  "model": "THUDM/GLM-Z1-9B-0414", 
+	  "base_url": "https://api.siliconflow.cn/v1",
+	  "gpt_options": {
+	      "max_tokens": 4096,
+	      "temperature": 0.7
+		},
+	  "stream": false
+    },
+    "ollama": {
+      "api_type": "ollama",
+      "model": "qwen2.5:1.5b",
+      "base_url": "http://127.0.0.1:11434",
+ 	  "gpt_options": {
+	      "max_tokens": 2048,
+	      "temperature": 0.5
+      }
+    }
+  },
+  "mcp_config": {
+    "server_reference": "default",
+    "servers": {
+    }
+  }
+}
